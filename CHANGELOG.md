@@ -1,11 +1,10 @@
 # Changelog
 
-## [6.0.2](https://github.com/roadrunner-server/proxy_ip_parser/compare/v6.0.1...v6.0.2) (2026-12-29)
+## 6.0.2 (2026-12-29)
 
+### 🎯 Core
 
-### Miscellaneous Chores
-
-* **release:** prepare v6.0.2 release ([9d549bc](https://github.com/roadrunner-server/proxy_ip_parser/commit/9d549bcff3a9647a6e488e88d9819fba4c42b269))
+- 📦 **Dependencies**: Update OpenTelemetry packages to `v1.48.0`, `go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp` to `v0.73.0`, `golang.org/x/sys` to `v0.51.0`, and the Go toolchain to `go1.27.5`.
 
 ## 6.0.1 (2026-12-01)
 
